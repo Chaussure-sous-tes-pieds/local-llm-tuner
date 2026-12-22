@@ -45,4 +45,4 @@ The scripts measure speed and catch regressions; they are not a full quality ben
 task you can grade automatically (tests that run, exact answers). Numbers depend on your machine: re-measure, do not
 copy settings.
 
-License: MIT.
+License: [No Big AI License (NBAI-1.0)](LICENSE).
